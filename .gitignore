@@ -1,0 +1,6 @@
+.claude/
+model_hub/
+__pycache__/
+**/__pycache__/
+*.pyc
+outputs/
